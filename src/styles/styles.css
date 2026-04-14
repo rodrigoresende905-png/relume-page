@@ -1,0 +1,54 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: #020617;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    padding: 80px 10%;
+    height: 90vh;
+}
+
+h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+p{
+    margin-bottom: 30px;
+    color: beige
+}
+
+.hero-buttons{
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary{
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: blue;
+    color: white;
+}
+
+.btn-secondary{
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
